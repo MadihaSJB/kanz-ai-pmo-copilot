@@ -47,7 +47,10 @@ flowchart TD
     PR --> OUT
     SC --> OUT
 
-    OUT -->|"Results for user review"| UI
+    %%OUT -->|"Results for user review"| UI
+
+OUT --> EPMO["Executive PMO Intelligence<br/>Consolidated project insights and outputs"]
+EPMO -->|"Results for user review"| UI
 
     NOTE["Logical information flow based on the solution design.<br/>Exact n8n execution order and dependencies require workflow verification."]
     NOTE -.-> N8N
