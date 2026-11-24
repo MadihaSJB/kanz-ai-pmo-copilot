@@ -140,6 +140,7 @@ PMO Copilot demonstrates how multi-agent AI and workflow automation can be appli
 By combining PMO knowledge, business process understanding and specialised AI capabilities, the solution explores how intelligent automation can reduce repetitive administrative work and support more effective project governance and decision-making.
 
 ---
+**Watch the PMO Copilot Demo**: https://drive.google.com/file/d/1x5dm1wZtHdeAp9ZldKvw-b8PmaX3Qe8G/view?usp=sharing
 
 ## Acknowledgements
 
