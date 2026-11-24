@@ -65,7 +65,7 @@ The agents operate through a coordinated workflow, with outputs contributing to 
 
 ## 5. Solution Architecture
 
-The prototype uses three principal technologies:
+The documented prototype architecture is based on three principal technologies:
 
 - **Lovable:** User interface for document submission and results presentation.
 - **n8n:** Workflow orchestration and coordination of AI processing.
@@ -122,6 +122,7 @@ AI-generated outputs require human validation before being used in formal projec
 The MVP focuses on uploaded project documentation. Live enterprise-system integrations, persistent project history, dashboards and automated communication distribution are outside the documented MVP scope.
 
 Output quality also depends on the completeness and accuracy of the supplied documents.
+The architecture diagram represents the documented logical solution design. It illustrates the intended component relationships and information flow; it is not a verified export of the original n8n workflow configuration.
 
 ## 10. Future Enhancements
 
