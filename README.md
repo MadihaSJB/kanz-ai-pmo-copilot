@@ -75,6 +75,10 @@ The prototype uses three principal technologies:
 
 User → Lovable Interface → n8n Workflow → Document Processing → Five Specialised AI Agents → Executive PMO Intelligence → Results
 
+### Detailed Architecture Diagram
+
+For the logical solution architecture, component relationships and agent-level workflow, see the [PMO Copilot Architecture Diagram](docs/PMO_Copilot_Architecture.md).
+
 ## 6. Input Documents
 
 The MVP is designed to process project documentation such as:
